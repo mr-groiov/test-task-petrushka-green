@@ -1,0 +1,43 @@
+1. REST API запрос
+GET /api/v1/partner-stores
+Host: petrushka-zelenaya.ru
+Accept: application/json
+Authorization: Bearer <token>
+
+2. Пример ответа REST API
+{
+  "stores": [
+    {
+      "id": "metro_001",
+      "name": "METRO",
+      "logoUrl": "https://cdn.petrushka-zelenaya.ru/assets/logos/metro.png",
+      "deliveryInfo": "Ближайшая доставка сегодня 21:00-23:00",
+      "externalUrl": "https://www.metro-cc.ru",
+      "priority": 3
+    },
+    {
+      "id": "ashan_002",
+      "name": "Ашан",
+      "logoUrl": "https://cdn.petrushka-zelenaya.ru/assets/logos/ashan.png",
+      "deliveryInfo": "Ближайшая доставка сегодня 18:00-20:00",
+      "externalUrl": "https://www.auchan.ru",
+      "priority": 2
+    },
+    {
+      "id": "vkusvill_003",
+      "name": "ВкусВилл",
+      "logoUrl": "https://cdn.petrushka-zelenaya.ru/assets/logos/vkusvill.png",
+      "deliveryInfo": "Быстрая доставка от 20 до 60 минут",
+      "externalUrl": "https://vkusvill.ru",
+      "priority": 1
+    },
+    {
+      "id": "viktoriya_004",
+      "name": "ВИКТОРИЯ",
+      "logoUrl": "https://cdn.petrushka-zelenaya.ru/assets/logos/viktoriya.png",
+      "deliveryInfo": "Ближайшая доставка сегодня 17:00-19:00",
+      "externalUrl": "https://viktoriya.ru",
+      "priority": 0
+    }
+  ]
+}
